@@ -1,0 +1,13 @@
+.banner {
+  background: radial-gradient(1200px 600px at 20% -200px, #0a1220 0%, #0f1115 60%);
+  border-bottom: 1px solid #1f2430;
+}
+.badge {
+  display: inline-block;
+  background: #0c1324;
+  color: #9ab5ff;
+  border: 1px solid #263b6b;
+  padding: 4px 8px;
+  border-radius: 999px;
+  font-size: 12px;
+}

@@ -1,0 +1,35 @@
+.payment-3d-ui {
+  padding: 80px 20px;
+  background: linear-gradient(to right,#e0f7fa,#f1f8ff);
+  font-family: 'Poppins', sans-serif;
+}
+
+.payment-card {
+  background:#fff;
+  padding:40px;
+  border-radius:20px;
+  box-shadow:0 30px 60px rgba(0,0,0,0.2);
+  transform:rotateY(-3deg) rotateX(2deg);
+  transition:.4s;
+}
+
+.payment-card:hover{
+  transform:rotateY(0) rotateX(0) scale(1.02);
+  box-shadow:0 40px 80px rgba(0,0,0,0.3);
+}
+
+.payment-card input{
+  width:100%;padding:12px;margin-bottom:20px;
+  border:1px solid #ccc;border-radius:8px;font-size:16px;
+}
+
+.upi-options{display:flex;justify-content:space-between;margin-bottom:20px}
+.upi-options img{width:60px;transition:.3s}
+.upi-options img:hover{transform:scale(1.1)}
+
+.payment-card button{
+  width:30%;padding:14px;
+  background:linear-gradient(to right,#00c6ff,#0072ff);
+  color:#fff;font-size:18px;border-radius:10px;
+  border:none;box-shadow:0 0 20px #00c6ff;cursor:pointer;
+}
